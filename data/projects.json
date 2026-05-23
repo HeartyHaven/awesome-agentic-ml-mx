@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Hugging Face ml-intern",
+    "url": "https://github.com/huggingface/ml-intern",
+    "category": "ML research agents",
+    "type": "Research agent",
+    "language": "Python",
+    "why": "Reads papers, trains models, and ships ML artifacts in an open workflow."
+  },
+  {
+    "name": "K-Dense scientific agent skills",
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "category": "Agent skill systems",
+    "type": "Skill pack",
+    "language": "Markdown / agent skills",
+    "why": "Large scientific skill library for research, science, engineering, analysis, finance, and writing."
+  },
+  {
+    "name": "GitHub agent skills",
+    "url": "https://github.blog/changelog/2026-04-16-manage-agent-skills-with-github-cli/",
+    "category": "Agent skill systems",
+    "type": "Skill system",
+    "language": "Markdown",
+    "why": "Makes skills a first-class installable developer artifact through gh skill."
+  },
+  {
+    "name": "Model Context Protocol",
+    "url": "https://modelcontextprotocol.io/",
+    "category": "MCP and tool access",
+    "type": "Protocol",
+    "language": "TypeScript / Python",
+    "why": "Standard interface for connecting agents to tools and data."
+  },
+  {
+    "name": "MCP Registry",
+    "url": "https://modelcontextprotocol.io/registry/about",
+    "category": "MCP and tool access",
+    "type": "Discovery",
+    "language": "JSON / metadata",
+    "why": "Official metadata repository for publicly accessible MCP servers."
+  },
+  {
+    "name": "LangGraph",
+    "url": "https://github.com/langchain-ai/langgraph",
+    "category": "Agent frameworks and coding agents",
+    "type": "Agent framework",
+    "language": "Python / TypeScript",
+    "why": "Builds resilient agent workflows as graphs."
+  },
+  {
+    "name": "Microsoft AutoGen",
+    "url": "https://github.com/microsoft/autogen",
+    "category": "Agent frameworks and coding agents",
+    "type": "Agent framework",
+    "language": "Python",
+    "why": "Programming framework for agentic AI and multi-agent workflows."
+  },
+  {
+    "name": "OpenHands",
+    "url": "https://github.com/OpenHands/OpenHands",
+    "category": "Agent frameworks and coding agents",
+    "type": "Coding agent platform",
+    "language": "Python / TypeScript",
+    "why": "Open platform for AI-driven software development agents."
+  },
+  {
+    "name": "Aider",
+    "url": "https://github.com/Aider-AI/aider",
+    "category": "Agent frameworks and coding agents",
+    "type": "CLI coding agent",
+    "language": "Python",
+    "why": "Terminal-based AI pair programming with Git-aware workflows."
+  },
+  {
+    "name": "OpenAI Evals",
+    "url": "https://github.com/openai/evals",
+    "category": "Benchmarks",
+    "type": "Evaluation framework",
+    "language": "Python",
+    "why": "Framework for evaluating LLMs and LLM systems."
+  }
+]
