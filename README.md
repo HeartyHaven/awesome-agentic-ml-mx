@@ -64,6 +64,7 @@ Agentic ML is moving fast. This repo tracks the projects that help agents do use
 | Project | Type | Language | Why it matters |
 | --- | --- | --- | --- |
 | [SWE-Skills-Bench](https://arxiv.org/abs/2603.15401) | Benchmark | Python | Measures whether agent skills improve software engineering tasks. |
+| [Bench-DoReMi](https://github.com/HeartyHaven/Bench-DoReMi) | Benchmark | Python | Tests whether LLM agents can repair 65 faulty ML models (bad labels, backdoors, shortcuts, conversion errors) without gradients, and how much missing examples, tools or fault descriptions lower the pass rate. |
 | [OpenAI Evals](https://github.com/openai/evals) | Evaluation framework | Python | Framework for evaluating LLMs and LLM systems. |
 | `agent-skill-bench` | Planned benchmark | Python | Intended to test research-specific skills against ML workflows. |
 
